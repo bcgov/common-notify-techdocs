@@ -118,7 +118,7 @@ Within each group, assign the appropriate Notify role(s).
 
 1. Go to Notify:
    - Production: https://notify.digital.gov.bc.ca/
-   - Test: https://common-notify-test.apps.silver.devops.gov.bc.ca/
+   - Test: https://test.notify.digital.gov.bc.ca/
 2. Sign in with IDIR.
 3. Select your tenant.
 4. Confirm that the correct tenant is displayed.

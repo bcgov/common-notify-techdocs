@@ -13,13 +13,17 @@ nav:
     - Onboarding:
         - Self-Service Onboarding Quick Guide: ./Onboarding/onboarding-guide.md
     - Features:
-        - Extensibility and plugins: ./README_REPO/#extensibility-and-plugins
-        - Tracking and status: ./README_REPO/#tracking-and-status
+        - Home and Dashboard: Home-and-Dashboard.md
+        - Notification Templates: Notification-Templates.md
+        - Notification Events: Notification-Events.md
+        - Sending Notifications: Sending-Notifications.md
+        - Mail Merge: ./README_REPO/#4-mail-merge-bulk-send
         - Preview: ./README_REPO/#preview-before-sending
+        - Tracking and status: ./README_REPO/#tracking-and-status
+        - SMS Character Count and Message Parts: SMS-Character-Count.md
+        - Extensibility and plugins: ./README_REPO/#extensibility-and-plugins
         - Legacy API migration: ./README_REPO/#gc-notify-api-compatibility
         - Inbuilt templates: ./README_REPO/#2-use-of-templates-and-parameter-substitution
-        - Notification Events: ./README_REPO/#3-use-of-notification-events
-        - Mail Merge: ./README_REPO/#4-mail-merge-bulk-send
         - Centralised User Management: ./CSTAR/#users-and-roles
         - External services:
             - Overview: ./README_REPO/#5-services   
@@ -68,7 +72,10 @@ nav:
         - Data Model: https://bcgov.github.io/common-notify/notify/relationships.html
         - Architecture: Architecture.md
 #        - Accessibility: TODO.md
-
+    - Help and Guidance:
+        - Frequently Asked Questions: Frequently-Asked-Questions.md
+        - Best Practices: Best-Practices.md
+        - Troubleshooting Common Issues: Troubleshooting.md
     - Roadmap: roadmap.md
 
 plugins:
