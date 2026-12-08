@@ -6,7 +6,7 @@ The Preview feature allows users to review how a notification template will appe
 
 Users can enter sample values for the template variables and view the rendered content. This helps verify that the message is displayed correctly and that the personalized values are populated as expected.
 
-![Email Notification Preview](Features/images/notify-email-preview.png)
+![Email Notification Preview](features/images/notify-email-preview.png)
 
 ## Previewing a Notification Template
 

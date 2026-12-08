@@ -6,7 +6,7 @@ Notification Events allow users to organize and configure notifications for spec
 
 The Notification Events page provides an overview of existing events, including their notification channels, descriptions and statuses. Users can also create new events and configure the notification channels required for each event.
 
-![Notification Events and Create New Event](Features/images/notify-notification-events.png)
+![Notification Events and Create New Event](features/images/notify-notification-events.png)
 
 ## Viewing Notification Events
 

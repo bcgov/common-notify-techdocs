@@ -4,7 +4,7 @@
 
 The Notification Templates page allows users to view and manage reusable notification templates for the selected tenant. Templates can be created for Email or SMS notifications and are available for use when sending notifications.
 
-![Notification Templates](Features/images/notify-notification-templates.png)
+![Notification Templates](features/images/notify-notification-templates.png)
 
 ## Viewing Notification Templates
 

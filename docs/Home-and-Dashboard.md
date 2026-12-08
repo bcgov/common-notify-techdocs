@@ -5,7 +5,7 @@
 
 The Home page provides users with an overview of their selected tenant, quick access to notification templates, and a summary of recent notification activity.
 
-![BC Gov Notify Home Page](Features/images/notify-home-dashboard.png)
+![BC Gov Notify Home Page](features/images/notify-home-dashboard.png)
 
 ## Tenant Overview
 
@@ -33,7 +33,7 @@ To create a reusable notification template:
 6. Select **Preview** to review the message.
 7. Select **Save** when the template is ready.
 
-![Create Reusable Template](Features/images/notify-create-template.png)
+![Create Reusable Template](features/images/notify-create-template.png)
 
 **Important:** The template title, type, syntax type and body are required fields. The selected syntax type cannot be changed after the template has been created.
 
