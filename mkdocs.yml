@@ -18,9 +18,8 @@ nav:
         - Notification Events: Notification-Events.md
         - Sending Notifications: Sending-Notifications.md
         - Mail Merge: ./README_REPO/#4-mail-merge-bulk-send
-        - Preview: ./README_REPO/#preview-before-sending
+        - Preview: Preview.md
         - Tracking and status: ./README_REPO/#tracking-and-status
-        - SMS Character Count and Message Parts: SMS-Character-Count.md
         - Extensibility and plugins: ./README_REPO/#extensibility-and-plugins
         - Legacy API migration: ./README_REPO/#gc-notify-api-compatibility
         - Inbuilt templates: ./README_REPO/#2-use-of-templates-and-parameter-substitution
@@ -84,6 +83,8 @@ plugins:
 #  - mkdocs-callouts
 markdown_extensions:
   - md_in_html
+  - admonition
+  - pymdownx.details
   - pymdownx.snippets:
       url_download: true
       base_path: docs
